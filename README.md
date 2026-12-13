@@ -1,4 +1,4 @@
-# Lung Cancer Risk Prediction (AI-ML-029)
+# Lung Cancer Risk Prediction
 
     pip install -r requirements.txt
     python train_model.py     # trains RF + XGBoost, writes models/ and outputs/figures/
